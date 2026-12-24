@@ -12,7 +12,7 @@
 	"dependencies": {
 		"@react-firebase/auth": "^0.2.10",
 		"aos": "^2.3.4",
-		"axios": "1.20.0",
+		"axios": "1.22.0",
 		"emailjs-com": "^3.2.0",
 		"firebase": "12.18.0",
 		"kramed": "^0.5.6",
